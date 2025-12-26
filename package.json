@@ -1,0 +1,23 @@
+{
+  "name": "websocket-room-server",
+  "version": "1.0.0",
+  "description": "Production-ready WebSocket server with room management and auto-reconnection",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "client": "node client.js"
+  },
+  "keywords": [
+    "websocket",
+    "rooms",
+    "reconnection",
+    "real-time"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
